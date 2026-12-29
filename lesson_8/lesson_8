@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>My superhero Card</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <h1 class="hero-name">Thunder Kid</h1>
+        <p clas="tagline">the most powerful hero in the school</p>
+
+        <h2 class="label">super powers</h2>
+        <p class="power">Can lift a school bus</p>
+        <p class="power">Can lift a school bus</p>
+
+        <h2 class="label">weaknesses</h2>
+        <p class="weakness">Broccoli</p>
+
+        <p class="badge">Top Hero</p>
+
+        <p class="made-By">Created by john</p>
+
+    </body>
+</html>
